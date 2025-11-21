@@ -1,0 +1,28 @@
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-inline: 16px;
+  padding-block: 8px;
+  background-color: hsl(0, 0%, 20%);
+  color: white;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+
+  ul {
+    list-style: none;
+  }
+
+  li,
+  > span {
+    cursor: pointer;
+    &:hover {
+      color: #777;
+    }
+  }
+}
